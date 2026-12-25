@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-25 01:20:47,http://cdn5.163189.xyz/163189/rthk33
+2026-12-25 10:22:19,http://cdn5.163189.xyz/163189/rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33
@@ -19,8 +19,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
-浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8
 
 ☘️广东频道,#genre#
@@ -28,15 +28,15 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17
 
 🌊港·澳·台,#genre#
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/
-翡翠台,https://10.fast.hidns.vip/163189/fct/
 翡翠台,https://cdn.qd.je/163189.php?id=jade
+翡翠台,https://10.fast.hidns.vip/163189/fct/
 翡翠台,http://cdn5.163189.xyz/163189/hlfct
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw
 凤凰中文,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
-凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰资讯,https://cdn.qd.je/163189/fhzx
+凤凰资讯,http://cdn5.163189.xyz/163189/fhzx
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 Viutv,http://r.jdshipin.com/vSJvl
@@ -75,10 +75,10 @@ Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
 笑傲江湖,https://live.metshop.top/huya/26355790
 天龙八部,https://live.metshop.top/huya/23903123
 鹿鼎记,https://live.metshop.top/huya/23650774
-仙剑奇侠传,https://live.metshop.top/yy/1382749903
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903
-三国演义,https://live.metshop.top/huya/11602081
+仙剑奇侠传,https://live.metshop.top/yy/1382749903
 三国演义,https://live.ottiptv.cc/huya/11602081
+三国演义,https://live.metshop.top/huya/11602081
 水浒传,http://live.ottiptv.cc/huya/26355860
 水浒传,https://live.ottiptv.cc/yy/1353873252
 新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969
@@ -87,5 +87,5 @@ Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv
 封神榜,https://live.ottiptv.cc/huya/29465849
 封神榜,http://live.ottiptv.cc/huya/29465849
 封神榜,https://lbds.us.ci/29465849
-射雕英雄传,https://live.ottiptv.cc/huya/23824164
 射雕英雄传,https://live.metshop.top/huya/23824164
+射雕英雄传,https://live.ottiptv.cc/huya/23824164
